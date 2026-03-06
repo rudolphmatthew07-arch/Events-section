@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: #b3e5fc;
+}
+
+#events {
+  background: #c8f0f8;
+  padding: 60px 80px 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+#events h2 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: #1a237e;
+  margin-bottom: 50px;
+  letter-spacing: -1px;
+}
+
+.event-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 60px;
+  gap: 40px;
+}
+
+.event-row.text-left .event-text { 
+  order: 1; 
+  flex: 1; 
+  max-width: 480px; 
+}
+.event-row.text-left .event-image { 
+  order: 2; 
+  flex: 0 0 auto; 
+}
+
+.event-row.text-right .event-image { 
+  order: 1; 
+  flex: 0 0 auto; 
+}
+.event-row.text-right .event-text  { 
+  order: 2; 
+  flex: 1; 
+  max-width: 480px; 
+  text-align: center; 
+}
+
+.event-text h3 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #1a237e;
+  margin-bottom: 10px;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.event-text h3::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background: #42a5f5;
+  border-radius: 2px;
+}
+
+.event-row.text-right .event-text h3::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.event-text p {
+  margin-top: 14px;
+  text-align: start;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #37474f;
+  line-height: 1.7;
+}
+
+.event-image img {
+  max-height: 500px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
